@@ -1,0 +1,9 @@
+{
+  "name": "sefer-bottega",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check src/app.js",
+    "build": "node scripts/build.mjs"
+  }
+}

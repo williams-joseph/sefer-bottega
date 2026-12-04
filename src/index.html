@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Your personal library for prompts, playbooks and notes."><title>Sefer Bottega — Personal Library</title><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body><aside class="sidebar"><a href="./" class="brand"><span class="logo" data-icon="book"></span><span>Sefer Bottega<small>PERSONAL LIBRARY</small></span></a>
+<div class="navlabel">LIBRARY</div><nav id="nav" aria-label="Library"></nav>
+<button class="sync" id="sync"><span class="sync-icon" data-icon="cloud"></span><span><strong>Firebase sync</strong><small id="sync-state">Stored on this device</small></span></button></aside>
+<main><header class="top"><div class="crumb"><span data-icon="grid"></span> <span>Library</span><b>/</b><strong id="crumb">All entries</strong></div><button class="primary" id="add"><span data-icon="plus"></span> New entry</button></header>
+<div class="page"><section class="hero"><div class="hero-text"><div class="overline"><span>✦</span> YOUR SECOND BRAIN</div><h1>Keep good ideas <em>close.</em></h1><p>Prompts you reuse, steps you forget, and notes worth keeping.</p></div><div class="art" aria-hidden="true"><i></i><i></i><i></i><span>✧</span><b>✦</b></div></section>
+<section class="library" aria-labelledby="heading"><div class="section-head"><div><h2 id="heading">All entries</h2><div id="count"></div></div><label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search library…" aria-label="Search library"><kbd>/</kbd></label></div><div class="cards" id="cards"></div></section>
+</div></main>
+<dialog id="dialog"><div id="dialog-body"></div></dialog><div class="toast" id="toast" role="status"></div>
+</body></html>
